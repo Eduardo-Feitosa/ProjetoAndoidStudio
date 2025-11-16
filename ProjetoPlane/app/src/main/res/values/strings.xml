@@ -1,0 +1,25 @@
+<resources>
+    <string name="app_name">ProjetoMoblieCRM</string>
+    <string name="entrar">Entrar</string>
+    <string name="textocad">Já tem conta? Faça login</string>
+
+    <!-- Strings do FormCadastro -->
+    <string name="hint_nome">Nome completo</string>
+    <string name="hint_cpf">CPF</string>
+    <string name="hint_data_nascimento">Data de nascimento</string>
+    <string name="hint_email">Email</string>
+    <string name="hint_senha">Senha</string>
+    <string name="btn_cadastrar">Cadastrar</string>
+
+    <!-- Strings do layout de Relatórios -->
+    <string name="relatorio_titulo">Relatório</string>
+    <string name="hint_nome_oportunidade">Nome da Oportunidade</string>
+    <string name="hint_observacoes">Observações</string>
+    <string name="hint_lucro">Provável Lucro</string>
+    <string name="hint_envolvidos">Envolvidos</string>
+    <string name="botao_salvar">Salvar</string>
+    <string name="botao_lista_relatorios">Lista de Relatórios</string>
+    <string name="email">Email</string>
+    <string name="senha">Senha</string>
+    <string name="sair">Sair</string>
+</resources>
